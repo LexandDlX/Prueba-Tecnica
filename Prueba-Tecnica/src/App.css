@@ -1,0 +1,180 @@
+/* ======== ESTRUCTURA GENERAL ======== */
+body {
+  background-color: #f4f6f8;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Centrar todo el contenido */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ======== TITULOS ======== */
+h2 {
+  color: #212529;
+  letter-spacing: 0.5px;
+}
+
+.text-muted {
+  color: #6c757d !important;
+}
+
+/* ======== TABLA ======== */
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.table th,
+.table td {
+  vertical-align: middle !important;
+}
+
+.table thead th {
+  background-color: #343a40;
+  color: #fff;
+  border: none;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+/* Imágenes en tabla */
+.table img {
+  object-fit: cover;
+  border-radius: 8px;
+  width: 80px;
+  height: 80px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ======== BOTONES ======== */
+.btn {
+  font-weight: 500;
+  border-radius: 10px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-sm {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Botones de acción centrados */
+.table td:last-child {
+  text-align: center;
+  vertical-align: middle !important;
+}
+
+/* Botón principal */
+.btn-primary {
+  background-color: #0069d9;
+  border-color: #0062cc;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* ======== MODAL ======== */
+.modal-content {
+  border-radius: 15px;
+}
+
+.modal-header {
+  border-bottom: none;
+}
+
+.modal-footer {
+  border-top: none;
+}
+
+.modal-body {
+  background-color: #f9fafb;
+}
+
+.input-group-text {
+  border-radius: 8px 0 0 8px;
+}
+
+/* Centrar el formulario del modal */
+form {
+  margin: 0 auto;
+}
+
+/* Botón guardar centrado */
+.modal-body .btn-success {
+  width: 100%;
+  max-width: 200px;
+}
+
+/* ======== PAGINACIÓN ======== */
+.d-flex.justify-content-center button {
+  min-width: 120px;
+}
+
+/* ======== LOADER ======== */
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* ======== RESPONSIVE DESIGN ======== */
+@media (max-width: 992px) {
+  .table img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .table th,
+  .table td {
+    font-size: 0.9rem;
+  }
+
+  .btn-sm {
+    width: 36px;
+    height: 36px;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .modal-dialog {
+    margin: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .table {
+    font-size: 0.85rem;
+  }
+
+  .btn {
+    font-size: 0.8rem;
+  }
+
+  .modal-body input {
+    font-size: 0.9rem;
+  }
+}
